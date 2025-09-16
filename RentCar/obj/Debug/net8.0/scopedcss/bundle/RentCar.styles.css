@@ -1,0 +1,49 @@
+/* _content/RentCar/Pages/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-zhkpqg9bkf] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-zhkpqg9bkf] {
+  color: #0077cc;
+}
+
+.btn-primary[b-zhkpqg9bkf] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-zhkpqg9bkf], .nav-pills .show > .nav-link[b-zhkpqg9bkf] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-zhkpqg9bkf] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-zhkpqg9bkf] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-zhkpqg9bkf] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-zhkpqg9bkf] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-zhkpqg9bkf] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

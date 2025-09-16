@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../css/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <script src="https://unpkg.com/feather-icons"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Homepage</title>
+    </head>
+
+    <body>
+        <nav class="navbar">
+            <div class="navbar-a">
+                <div class="hamburger" onclick="toggleSidebar()">☰</div>
+                <a href="../html/main.html">RentCar</a>
+            </div>
+
+            <div class="navbar-nav">
+                <a href="../html/login.html">Login</a>
+                <a href="../html/register.html">Register</a>
+            </div>
+        </nav>
+
+        <section>
+            <div class="sidebar" id="sidebar">
+                <span class="close-btn" onclick="toggleSidebar()">X</span>
+                <a href="../html/main.html">Home</a>
+                <a href="../html/history.html">Riwayat Penyewaan</a>
+                <a href="Kontak Kami">Kontak Kami</a>
+            </div>
+        </section>
+
+        <section>
+            <div class="banner">
+                <h1>Selamat Datang di Rental Mobil Kami</h1>
+            </div>
+
+            
+            <div class="search-form">
+                <div>
+                    <label for="pickup-date">Pickup Date:</label>
+                    <input type="date" id="pickup-date" placeholder="Select Pickup Date">
+                </div>
+
+                <div>
+                    <label for="return-date">Return Date:</label>
+                    <input type="date" id="return-date" placeholder="Select Return Date">
+                </div>
+
+                <div>
+                    <label for="year-filter">Filter Tahun Pembuatan:</label>
+                    <select id="year-filter">
+                        <option>Semua Tahun</option>
+                        <option>2023</option>
+                        <option>2022</option>
+                        <option>2021</option>
+                        <option>2020</option>
+                        <option>2019</option>
+                        <option>2018</option>
+                        <option>2017</option>
+                        <option>2016</option>
+                        <option>2015</option>
+                        <option>2014</option>
+                    </select>
+                </div>
+
+                <button onclick="search()">Cari</button>
+            </div>
+
+            <div id="results"></div>
+            <div id="pagination"></div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2024 RenCar App. Semua Hak Dilindungi.</p>
+        </footer>
+
+        <script src="../js/hamburger.js"></script>
+        <script src="../js/search.js"></script>
+    </body>
+</html>

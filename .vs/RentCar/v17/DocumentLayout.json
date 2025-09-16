@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\rentcar.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\rentcar.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\mscar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\mscar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\ltpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\ltpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\result\\gethistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\result\\gethistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\result\\getcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\result\\getcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\result\\getcarresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\result\\getcarresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\result\\getcardetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\result\\getcardetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\result\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\result\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\request\\registercustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\request\\registercustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\model\\request\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\model\\request\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\controllers\\authentificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\controllers\\authentificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|e:\\it_div\\miniproject\\hardianraffaell_2702320431__mini project\\hardianraffaell_2702320431_asp.net\\rentcar\\rentcar.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D9F5331A-BC1C-45A7-8122-6000F1468F90}|RentCar\\RentCar.csproj|solutionrelative:rentcar\\rentcar.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RentCar.http",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\RentCar.http",
+              "RelativeDocumentMoniker": "RentCar\\RentCar.http",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\RentCar.http",
+              "RelativeToolTip": "RentCar\\RentCar.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-16T05:16:59.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "RentCar\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "RentCar\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T05:16:51.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MsCar.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\MsCar.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\MsCar.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\MsCar.cs",
+              "RelativeToolTip": "RentCar\\Model\\MsCar.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:16:32.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetCarDetail.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetCarDetail.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Result\\GetCarDetail.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetCarDetail.cs",
+              "RelativeToolTip": "RentCar\\Model\\Result\\GetCarDetail.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:33.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetCarResult.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetCarResult.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Result\\GetCarResult.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetCarResult.cs",
+              "RelativeToolTip": "RentCar\\Model\\Result\\GetCarResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:35.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetCustomer.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetCustomer.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Result\\GetCustomer.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetCustomer.cs",
+              "RelativeToolTip": "RentCar\\Model\\Result\\GetCustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:36.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetHistory.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetHistory.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Result\\GetHistory.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\GetHistory.cs",
+              "RelativeToolTip": "RentCar\\Model\\Result\\GetHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:39.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Program.cs",
+              "RelativeDocumentMoniker": "RentCar\\Program.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Program.cs",
+              "RelativeToolTip": "RentCar\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvygAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T12:32:58.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RentCar\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "RentCar\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:11:32.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Result\\ApiResponse.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Result\\ApiResponse.cs",
+              "RelativeToolTip": "RentCar\\Model\\Result\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:16:09.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LogIN.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Request\\LogIN.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Request\\LogIN.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Request\\LogIN.cs",
+              "RelativeToolTip": "RentCar\\Model\\Request\\LogIN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:15.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LtPayment.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\LtPayment.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\LtPayment.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\LtPayment.cs",
+              "RelativeToolTip": "RentCar\\Model\\LtPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:30.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "RentCar\\Controllers\\CarController.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Controllers\\CarController.cs",
+              "RelativeToolTip": "RentCar\\Controllers\\CarController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwFMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:21.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthentificationController.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Controllers\\AuthentificationController.cs",
+              "RelativeDocumentMoniker": "RentCar\\Controllers\\AuthentificationController.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Controllers\\AuthentificationController.cs",
+              "RelativeToolTip": "RentCar\\Controllers\\AuthentificationController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:11:36.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "site.css",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "RentCar\\wwwroot\\css\\site.css",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "RentCar\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-16T05:13:51.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterCustomer.cs",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Request\\RegisterCustomer.cs",
+              "RelativeDocumentMoniker": "RentCar\\Model\\Request\\RegisterCustomer.cs",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Model\\Request\\RegisterCustomer.cs",
+              "RelativeToolTip": "RentCar\\Model\\Request\\RegisterCustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T20:12:10.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.js",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "RentCar\\wwwroot\\js\\site.js",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "RentCar\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-16T05:13:45.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RentCar\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RentCar\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-29T15:47:53.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\appsettings.json",
+              "RelativeDocumentMoniker": "RentCar\\appsettings.json",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\appsettings.json",
+              "RelativeToolTip": "RentCar\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-29T15:47:40.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RentCar",
+              "DocumentMoniker": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\RentCar.csproj",
+              "RelativeDocumentMoniker": "RentCar\\RentCar.csproj",
+              "ToolTip": "E:\\IT_DIV\\MiniProject\\HARDIANRAFFAELL_2702320431__MINI PROJECT\\HARDIANRAFFAELL_2702320431_ASP.NET\\RentCar\\RentCar.csproj",
+              "RelativeToolTip": "RentCar\\RentCar.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-10-29T12:54:38.37Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
